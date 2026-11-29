@@ -1,0 +1,763 @@
+{
+  "name": "KS Colour Pack Reference",
+  "version": "1.1.0",
+  "generatedOn": "2026-11-24",
+  "notes": [
+    "Generated from the CSS sources listed in sourceFiles. A value that is a single token is written as the bare custom-property name (e.g. \"--color-ks-bg-primary\" means var(--color-ks-bg-primary)); compound values keep their var() calls.",
+    "Build output is written to theme/dist/theme-pack.css and theme/dist/theme-pack.min.css by `npm run build` in theme/scripts.",
+    "The `transition` declarations on util-* classes are omitted here (150ms ease on background-color, border-color and, where relevant, color).",
+    "Naming: 'error' is the class-name for the danger palette. Class names use `error`; the underlying tokens keep the `danger` name (e.g. .text-error -> --color-ks-text-danger-primary).",
+    "'alt' means the alternate shade one step off the default: .bg-alt = bg-quaternary, .fg-alt = fg-brand-secondary, .text-alt = text-brand-secondary, .border-alt = border-brand-solid-alt.",
+    "classes/control_util.css (brand-control, option-wrapper, scrollbarControl) is intentionally not part of this reference.",
+    "Dark mode: add .ks-dark-mode or [data-theme=\"dark\"] on a root element; tokens re-resolve automatically."
+  ],
+  "sourceFiles": [
+    "classes/class.css",
+    "classes/util.css"
+  ],
+  "groups": {
+    "atomicClasses": {
+      "description": "Single-purpose atomic colour classes from class.css. Each sets exactly one property.",
+      "items": [
+        {
+          "class": "bg-primary",
+          "property": "background-color",
+          "tokens": [
+            "--color-ks-bg-primary"
+          ]
+        },
+        {
+          "class": "bg-secondary",
+          "property": "background-color",
+          "tokens": [
+            "--color-ks-bg-secondary"
+          ]
+        },
+        {
+          "class": "bg-tertiary",
+          "property": "background-color",
+          "tokens": [
+            "--color-ks-bg-tertiary"
+          ]
+        },
+        {
+          "class": "bg-alt",
+          "property": "background-color",
+          "tokens": [
+            "--color-ks-bg-quaternary"
+          ]
+        },
+        {
+          "class": "bg-disabled",
+          "property": "background-color",
+          "tokens": [
+            "--color-ks-bg-disabled"
+          ]
+        },
+        {
+          "class": "bg-brand",
+          "property": "background-color",
+          "tokens": [
+            "--color-ks-bg-brand-primary"
+          ]
+        },
+        {
+          "class": "bg-transparent",
+          "property": "background-color",
+          "tokens": [
+            "--color-ks-base-transparent"
+          ]
+        },
+        {
+          "class": "bg-overlay",
+          "property": "background-color",
+          "tokens": [
+            "--color-ks-overlay-bg"
+          ]
+        },
+        {
+          "class": "fg-primary",
+          "property": "color",
+          "tokens": [
+            "--color-ks-fg-primary"
+          ]
+        },
+        {
+          "class": "fg-secondary",
+          "property": "color",
+          "tokens": [
+            "--color-ks-fg-secondary"
+          ]
+        },
+        {
+          "class": "fg-tertiary",
+          "property": "color",
+          "tokens": [
+            "--color-ks-fg-tertiary"
+          ]
+        },
+        {
+          "class": "fg-alt",
+          "property": "color",
+          "tokens": [
+            "--color-ks-fg-brand-secondary"
+          ]
+        },
+        {
+          "class": "fg-disabled",
+          "property": "color",
+          "tokens": [
+            "--color-ks-fg-disabled"
+          ]
+        },
+        {
+          "class": "fg-brand",
+          "property": "color",
+          "tokens": [
+            "--color-ks-fg-brand-primary"
+          ]
+        },
+        {
+          "class": "text-primary",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-primary"
+          ]
+        },
+        {
+          "class": "icon-primary",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-primary"
+          ]
+        },
+        {
+          "class": "text-secondary",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-secondary"
+          ]
+        },
+        {
+          "class": "text-tertiary",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-tertiary"
+          ]
+        },
+        {
+          "class": "text-alt",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-brand-secondary"
+          ]
+        },
+        {
+          "class": "text-disabled",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-disabled"
+          ]
+        },
+        {
+          "class": "text-brand",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-brand-primary"
+          ]
+        },
+        {
+          "class": "text-error",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-danger-primary"
+          ]
+        },
+        {
+          "class": "text-warning",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-warning-primary"
+          ]
+        },
+        {
+          "class": "text-success",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-success-primary"
+          ]
+        },
+        {
+          "class": "text-info",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-info-primary"
+          ]
+        },
+        {
+          "class": "text-placeholder",
+          "property": "color",
+          "tokens": [
+            "--color-ks-text-placeholder"
+          ],
+          "alsoMatches": [
+            "::placeholder"
+          ]
+        },
+        {
+          "class": "border-primary",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-primary"
+          ]
+        },
+        {
+          "class": "border-secondary",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-secondary"
+          ]
+        },
+        {
+          "class": "border-tertiary",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-tertiary"
+          ]
+        },
+        {
+          "class": "border-alt",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-brand-solid-alt"
+          ]
+        },
+        {
+          "class": "border-disabled",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-disabled"
+          ]
+        },
+        {
+          "class": "border-brand",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-brand"
+          ]
+        },
+        {
+          "class": "border-error",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-danger"
+          ]
+        },
+        {
+          "class": "border-success",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-success"
+          ]
+        },
+        {
+          "class": "border-warning",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-warning"
+          ]
+        },
+        {
+          "class": "border-info",
+          "property": "border-color",
+          "tokens": [
+            "--color-ks-border-info"
+          ]
+        }
+      ]
+    },
+    "bundleUtils": {
+      "description": "Utility classes from util.css: combined bg + text + border bundles (tinted / outlined / solid), scrollbar, focus rings, icon colours and links. `states` keys are pseudo-classes (hover, visited, active, focus-visible) or `disabled` (.disabled / [aria-disabled=\"true\"]).",
+      "items": [
+        {
+          "class": "util-primary",
+          "base": {
+            "background-color": "--color-ks-bg-primary",
+            "color": "--color-ks-text-primary",
+            "border-color": "--color-ks-border-primary"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-primary-hover",
+              "border-color": "--color-ks-border-primary-alt"
+            }
+          }
+        },
+        {
+          "class": "util-secondary",
+          "base": {
+            "background-color": "--color-ks-bg-secondary",
+            "color": "--color-ks-text-secondary",
+            "border-color": "--color-ks-border-secondary"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-secondary-hover",
+              "border-color": "--color-ks-border-primary"
+            }
+          }
+        },
+        {
+          "class": "util-tertiary",
+          "base": {
+            "background-color": "--color-ks-bg-tertiary",
+            "color": "--color-ks-text-tertiary",
+            "border-color": "--color-ks-border-tertiary"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-quaternary",
+              "border-color": "--color-ks-border-secondary"
+            }
+          }
+        },
+        {
+          "class": "util-alt",
+          "base": {
+            "background-color": "--color-ks-bg-quaternary",
+            "color": "--color-ks-text-secondary",
+            "border-color": "--color-ks-border-primary-alt"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-quaternary",
+              "border-color": "--color-ks-border-brand-solid-alt"
+            }
+          }
+        },
+        {
+          "class": "util-disabled",
+          "base": {
+            "background-color": "--color-ks-bg-disabled",
+            "color": "--color-ks-text-disabled",
+            "border-color": "--color-ks-border-disabled",
+            "cursor": "not-allowed",
+            "pointer-events": "none"
+          }
+        },
+        {
+          "class": "util-brand",
+          "base": {
+            "background-color": "--color-ks-bg-brand-primary",
+            "color": "--color-ks-text-brand-secondary",
+            "border-color": "--color-ks-border-brand"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-brand-secondary",
+              "border-color": "--color-ks-border-brand-solid"
+            }
+          }
+        },
+        {
+          "class": "util-brand-outlined",
+          "base": {
+            "background-color": "transparent",
+            "color": "--color-ks-text-brand-secondary",
+            "border-color": "--color-ks-border-brand-solid"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-brand-primary",
+              "border-color": "--color-ks-border-brand-solid-alt"
+            }
+          }
+        },
+        {
+          "class": "util-brand-solid",
+          "base": {
+            "background-color": "--color-ks-bg-brand-solid",
+            "color": "--color-ks-on-brand-solid-primary",
+            "border-color": "--color-ks-bg-brand-solid"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-brand-solid-hover",
+              "border-color": "--color-ks-bg-brand-solid-hover"
+            }
+          }
+        },
+        {
+          "class": "util-neutral",
+          "base": {
+            "background-color": "--color-ks-neutral-bg",
+            "color": "--color-ks-neutral-text",
+            "border-color": "--color-ks-neutral-border"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-secondary-hover",
+              "border-color": "--color-ks-neutral-border-outlined"
+            }
+          }
+        },
+        {
+          "class": "util-neutral-outlined",
+          "base": {
+            "background-color": "--color-ks-neutral-bg-outlined",
+            "color": "--color-ks-neutral-text-outlined",
+            "border-color": "--color-ks-neutral-border-outlined"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-neutral-bg",
+              "border-color": "--color-ks-neutral-border"
+            }
+          }
+        },
+        {
+          "class": "util-neutral-solid",
+          "base": {
+            "background-color": "--color-ks-neutral-bg-solid",
+            "color": "--color-ks-neutral-text-solid",
+            "border-color": "--color-ks-neutral-border-solid"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-primary-solid",
+              "border-color": "--color-ks-bg-primary-solid"
+            }
+          }
+        },
+        {
+          "class": "util-success",
+          "base": {
+            "background-color": "--color-ks-success-bg",
+            "color": "--color-ks-success-text",
+            "border-color": "--color-ks-success-border"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-success-secondary",
+              "border-color": "--color-ks-border-success"
+            }
+          }
+        },
+        {
+          "class": "util-success-outlined",
+          "base": {
+            "background-color": "--color-ks-success-bg-outlined",
+            "color": "--color-ks-success-text-outlined",
+            "border-color": "--color-ks-success-border-outlined"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-success-bg",
+              "border-color": "--color-ks-success-border"
+            }
+          }
+        },
+        {
+          "class": "util-success-solid",
+          "base": {
+            "background-color": "--color-ks-success-bg-solid",
+            "color": "--color-ks-success-text-solid",
+            "border-color": "--color-ks-success-border-solid"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-success-bg-solid-hover",
+              "border-color": "--color-ks-success-bg-solid-hover"
+            }
+          }
+        },
+        {
+          "class": "util-info",
+          "base": {
+            "background-color": "--color-ks-info-bg",
+            "color": "--color-ks-info-text",
+            "border-color": "--color-ks-info-border"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-info-secondary",
+              "border-color": "--color-ks-border-info"
+            }
+          }
+        },
+        {
+          "class": "util-info-outlined",
+          "base": {
+            "background-color": "--color-ks-info-bg-outlined",
+            "color": "--color-ks-info-text-outlined",
+            "border-color": "--color-ks-info-border-outlined"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-info-bg",
+              "border-color": "--color-ks-info-border"
+            }
+          }
+        },
+        {
+          "class": "util-info-solid",
+          "base": {
+            "background-color": "--color-ks-info-bg-solid",
+            "color": "--color-ks-info-text-solid",
+            "border-color": "--color-ks-info-border-solid"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-info-bg-solid-hover",
+              "border-color": "--color-ks-info-bg-solid-hover"
+            }
+          }
+        },
+        {
+          "class": "util-error",
+          "base": {
+            "background-color": "--color-ks-danger-bg",
+            "color": "--color-ks-danger-text",
+            "border-color": "--color-ks-danger-border"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-danger-secondary",
+              "border-color": "--color-ks-border-danger"
+            }
+          }
+        },
+        {
+          "class": "util-error-outlined",
+          "base": {
+            "background-color": "--color-ks-danger-bg-outlined",
+            "color": "--color-ks-danger-text-outlined",
+            "border-color": "--color-ks-danger-border-outlined"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-danger-bg",
+              "border-color": "--color-ks-danger-border"
+            }
+          }
+        },
+        {
+          "class": "util-error-solid",
+          "base": {
+            "background-color": "--color-ks-danger-bg-solid",
+            "color": "--color-ks-danger-text-solid",
+            "border-color": "--color-ks-danger-border-solid"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-danger-bg-solid-hover",
+              "border-color": "--color-ks-danger-bg-solid-hover"
+            }
+          }
+        },
+        {
+          "class": "util-warning",
+          "base": {
+            "background-color": "--color-ks-warning-bg",
+            "color": "--color-ks-warning-text",
+            "border-color": "--color-ks-warning-border"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-bg-warning-secondary",
+              "border-color": "--color-ks-border-warning"
+            }
+          }
+        },
+        {
+          "class": "util-warning-outlined",
+          "base": {
+            "background-color": "--color-ks-warning-bg-outlined",
+            "color": "--color-ks-warning-text-outlined",
+            "border-color": "--color-ks-warning-border-outlined"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-warning-bg",
+              "border-color": "--color-ks-warning-border"
+            }
+          }
+        },
+        {
+          "class": "util-warning-solid",
+          "base": {
+            "background-color": "--color-ks-warning-bg-solid",
+            "color": "--color-ks-warning-text-solid",
+            "border-color": "--color-ks-warning-border-solid"
+          },
+          "states": {
+            "hover": {
+              "background-color": "--color-ks-warning-bg-solid-hover",
+              "border-color": "--color-ks-warning-bg-solid-hover"
+            }
+          }
+        },
+        {
+          "class": "util-scrollbar",
+          "base": {
+            "scrollbar-color": "var(--color-ks-scrollbar-thumb) var(--color-ks-scrollbar-track)"
+          },
+          "pseudoElements": {
+            "::-webkit-scrollbar-track": {
+              "background": "--color-ks-scrollbar-track",
+              "border-radius": "9999px"
+            },
+            "::-webkit-scrollbar-thumb": {
+              "background": "--color-ks-scrollbar-thumb",
+              "border-radius": "9999px",
+              "border": "2px solid var(--color-ks-scrollbar-track)"
+            },
+            "::-webkit-scrollbar-thumb:hover": {
+              "background": "--color-ks-scrollbar-thumb-hover"
+            },
+            "::-webkit-scrollbar-corner": {
+              "background": "--color-ks-scrollbar-track"
+            }
+          }
+        },
+        {
+          "class": "focus-ring-brand",
+          "states": {
+            "focus-visible": {
+              "border-color": "--color-ks-border-brand",
+              "box-shadow": "0 0 0 2px var(--color-ks-border-brand)"
+            }
+          }
+        },
+        {
+          "class": "focus-ring-neutral",
+          "states": {
+            "focus-visible": {
+              "border-color": "--color-ks-neutral-border-outlined",
+              "box-shadow": "0 0 0 2px var(--color-ks-neutral-border-outlined)"
+            }
+          }
+        },
+        {
+          "class": "focus-ring-success",
+          "states": {
+            "focus-visible": {
+              "border-color": "--color-ks-success-border",
+              "box-shadow": "0 0 0 2px var(--color-ks-success-border)"
+            }
+          }
+        },
+        {
+          "class": "focus-ring-info",
+          "states": {
+            "focus-visible": {
+              "border-color": "--color-ks-info-border",
+              "box-shadow": "0 0 0 2px var(--color-ks-info-border)"
+            }
+          }
+        },
+        {
+          "class": "focus-ring-warning",
+          "states": {
+            "focus-visible": {
+              "border-color": "--color-ks-warning-border",
+              "box-shadow": "0 0 0 2px var(--color-ks-warning-border)"
+            }
+          }
+        },
+        {
+          "class": "focus-ring-error",
+          "states": {
+            "focus-visible": {
+              "border-color": "--color-ks-danger-border",
+              "box-shadow": "0 0 0 2px var(--color-ks-danger-border)"
+            }
+          }
+        },
+        {
+          "class": "util-icon-primary",
+          "base": {
+            "color": "--color-ks-text-placeholder"
+          },
+          "states": {
+            "hover": {
+              "color": "--color-ks-text-primary"
+            }
+          }
+        },
+        {
+          "class": "util-icon-error",
+          "base": {
+            "color": "--color-ks-text-placeholder"
+          },
+          "states": {
+            "hover": {
+              "color": "--color-ks-text-danger-primary"
+            }
+          }
+        },
+        {
+          "class": "util-icon-success",
+          "base": {
+            "color": "--color-ks-text-placeholder"
+          },
+          "states": {
+            "hover": {
+              "color": "--color-ks-text-success-primary"
+            }
+          }
+        },
+        {
+          "class": "util-link",
+          "base": {
+            "color": "--color-ks-link-color",
+            "text-decoration": "underline",
+            "text-underline-offset": "2px"
+          },
+          "states": {
+            "visited": {
+              "color": "--color-ks-link-visited"
+            },
+            "hover": {
+              "color": "--color-ks-link-hover"
+            },
+            "active": {
+              "color": "--color-ks-link-active"
+            },
+            "disabled": {
+              "color": "--color-ks-link-disabled",
+              "cursor": "not-allowed",
+              "pointer-events": "none"
+            }
+          }
+        },
+        {
+          "class": "util-link-muted",
+          "base": {
+            "color": "inherit",
+            "text-decoration": "none",
+            "text-underline-offset": "2px"
+          },
+          "states": {
+            "hover": {
+              "text-decoration": "underline"
+            },
+            "focus-visible": {
+              "text-decoration": "underline"
+            },
+            "disabled": {
+              "color": "--color-ks-link-disabled",
+              "cursor": "not-allowed",
+              "pointer-events": "none"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "quickStats": {
+    "atomicClassCount": 36,
+    "utilityClassCount": 35,
+    "totalClassCount": 71
+  }
+}
